@@ -1,7 +1,7 @@
 const express = require('express')
 const app = express()
 const PORT = process.env.PORT || 3000
-const router = require('./router/router')
+const router = require('./router/user')
 const routerVideo = require('./router/video')
 
 // 默认状态
